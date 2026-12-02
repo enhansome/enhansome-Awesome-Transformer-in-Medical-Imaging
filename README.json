@@ -251,7 +251,7 @@
                 "open_issues": 36,
                 "owner": "HiLab-git",
                 "repo": "SSL4MIS",
-                "stars": 2712,
+                "stars": 2713,
                 "topics": [
                   "semi-supervised-learning"
                 ]
@@ -687,7 +687,7 @@
                 "open_issues": 6,
                 "owner": "icon-lab",
                 "repo": "ResViT",
-                "stars": 186,
+                "stars": 187,
                 "topics": [
                   "attention",
                   "deep-learning",
@@ -1079,7 +1079,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T23:25:52.459Z",
+    "last_updated": "2026-12-02T08:00:45.414Z",
     "original_repository_info": {
       "archived": false,
       "description": "[MedIA Journal] An ultimately comprehensive paper list of Vision Transformer/Attention, including papers, codes, and related websites",
